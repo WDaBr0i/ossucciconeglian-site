@@ -91,7 +91,7 @@ h3 { font-size: 27px; line-height: 1.15; }
 .assina { margin-top: 44px; font-size: 13px; letter-spacing: .04em; color: var(--pedra); }
 .abertura-foto { position: relative; }
 .portal { position: relative; aspect-ratio: 4 / 5.2; border-radius: 999px 999px 6px 6px; overflow: hidden; background: var(--linho); }
-.portal img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; object-position: 50% 30%; will-change: transform; }
+.portal img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; will-change: transform; }
 .portal::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(35,36,40,.06); }
 .selo { position: absolute; left: -38px; bottom: 54px; background: var(--nanquim); color: var(--papel); padding: 20px 26px 20px 22px; border-radius: 6px; display: flex; align-items: center; gap: 16px; font-size: 13px; line-height: 1.3; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 24px 50px -24px rgba(35,36,40,.55); }
 .selo-n { font-family: var(--serifa); font-size: 46px; line-height: 1; color: var(--ouro); letter-spacing: 0; }
