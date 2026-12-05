@@ -88,6 +88,7 @@ h3 { font-size: 27px; line-height: 1.15; }
 .abertura { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; overflow: hidden; padding: 130px 0 90px; }
 .abertura-in { position: relative; width: 100%; max-width: calc(var(--cx) + var(--lado) * 2); margin: 0 auto; padding: 0 var(--lado); display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(40px, 6vw, 110px); align-items: center; }
 .abertura h1 em { color: var(--grafite); position: relative; }
+.abertura-linha { margin-top: 18px; font-size: 14px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ouro-escuro); }
 .assina { margin-top: 44px; font-size: 13px; letter-spacing: .04em; color: var(--pedra); }
 .abertura-foto { position: relative; }
 .portal { position: relative; aspect-ratio: 4 / 5.2; border-radius: 999px 999px 6px 6px; overflow: hidden; background: var(--linho); }
@@ -170,13 +171,32 @@ h3 { font-size: 27px; line-height: 1.15; }
 
 /* ---------- 6. Quem atende ---------- */
 .quem { padding: var(--secao) 0; background: var(--branco); }
-.quem-in { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(48px, 8vw, 140px); align-items: center; }
+.quem-in { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(48px, 8vw, 140px); align-items: center; }
 .quem h2 em { color: var(--grafite); }
-.quem .apoio + .apoio { margin-top: 14px; }
+.quem h2 em { display: block; }
+.quem-id { margin-top: 30px; padding-left: 20px; border-left: 3px solid var(--ouro); }
+.quem-nome { font-family: var(--serifa); font-size: 26px; line-height: 1.2; color: var(--nanquim); }
+.quem-id .quem-oab { margin-top: 8px; }
+.quem-pos { margin-top: 4px; font-size: 15px; color: var(--pedra); }
+.geracoes { margin-top: 34px; display: flex; align-items: center; gap: 22px; padding: 22px 26px; background: var(--nanquim); border-radius: 6px; color: var(--cinza-claro); max-width: 30em; }
+.geracoes-n { font-family: var(--serifa); font-size: 64px; line-height: .9; color: var(--ouro); flex: none; }
+.geracoes p { font-size: 15px; line-height: 1.5; }
+.geracoes b { display: block; font-family: var(--serifa); font-weight: 400; font-size: 23px; line-height: 1.2; color: var(--papel); margin-bottom: 4px; }
+.quem-corpo { margin-top: 30px; }
+.quem-corpo p { font-size: 17px; line-height: 1.7; color: var(--grafite); max-width: 36em; }
+.quem-corpo p + p { margin-top: 14px; }
+.quem-inst { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--linho); font-size: 14px; line-height: 1.6; color: var(--pedra); max-width: 40em; }
+.docs { grid-column: 2; margin-top: 8px; padding: 34px 34px 30px; background: var(--papel); border-radius: 6px; }
+.docs h3 { font-size: 26px; }
+.docs ul { list-style: none; margin-top: 18px; }
+.docs li { position: relative; padding-left: 20px; font-size: 16px; line-height: 1.55; }
+.docs li + li { margin-top: 8px; }
+.docs li::before { content: ''; position: absolute; left: 0; top: .72em; width: 8px; height: 2px; background: var(--ouro); }
+.docs p { margin-top: 18px; font-size: 14px; color: var(--pedra); }
 .quem-oab { margin-top: 22px; font-size: 14px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--ouro-escuro); }
 .quem-areas { list-style: none; margin-top: 34px; display: flex; flex-wrap: wrap; gap: 10px; }
 .quem-areas li { padding: 10px 18px; border: 1px solid var(--linho); border-radius: 999px; font-size: 15px; background: var(--papel); }
-.quem-foto { position: relative; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: var(--nanquim); }
+.quem-foto { position: relative; align-self: start; position: sticky; top: 120px; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: var(--nanquim); }
 .quem-foto img:first-child { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; will-change: transform; }
 .quem-foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(35,36,40,0) 45%, rgba(35,36,40,.75) 100%); }
 .quem-simbolo { position: absolute; z-index: 1; left: 34px; bottom: 30px; width: 84px; opacity: .95; }
@@ -235,8 +255,9 @@ h3 { font-size: 27px; line-height: 1.15; }
   .selo { left: -20px; bottom: 36px; }
   .rolar { display: none; }
   .fixo { position: static; }
+  .docs { grid-column: auto; }
   .primeira-foto { max-width: 420px; }
-  .quem-foto { order: -1; max-width: 460px; }
+  .quem-foto { position: relative; top: auto; max-width: 460px; }
 }
 @media (max-width: 560px) {
   body { font-size: 17px; }
