@@ -82,7 +82,7 @@
     topo.classList.toggle('rolado', y > 30);
     if (!document.body.classList.contains('menu-aberto')) topo.classList.toggle('escondido', y > 600 && y > ultimoY + 2);
     if (y < ultimoY - 2) topo.classList.remove('escondido');
-    flutua.classList.toggle('visivel', y > window.innerHeight * 0.7);
+    if (flutua) flutua.classList.toggle('visivel', y > window.innerHeight * 0.7);
     var total = doc.scrollHeight - window.innerHeight;
     progresso.style.transform = 'scaleX(' + (total > 0 ? y / total : 0) + ')';
     ultimoY = y;
